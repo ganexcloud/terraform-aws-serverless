@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+### [1.0.8](https://github.com/ganexcloud/terraform-aws-serverless/compare/v1.0.7...v1.0.8) (2026-06-23)
+
+
+### Features
+
+* add lambda assume role policy override
+
 ### [1.0.7](https://github.com/ganexcloud/terraform-aws-serverless/compare/v1.0.6...v1.0.7) (2025-05-22)
 
 
