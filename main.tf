@@ -504,7 +504,7 @@ resource "aws_iam_user_policy_attachment" "deploy_additional_policy_attachment_i
 ### Serverless Lambda Role ###
 resource "aws_iam_role" "lambda" {
   name               = "${var.serverless_service_name}-${var.serverless_stage}-${data.aws_region.current.name}-lambdaRole"
-  assume_role_policy = data.aws_iam_policy_document.lambda_assume_role.json
+  assume_role_policy = var.lambda_assume_role_policy == null ? data.aws_iam_policy_document.lambda_assume_role.json : var.lambda_assume_role_policy
   tags               = var.tags
 }
 

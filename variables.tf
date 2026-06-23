@@ -26,6 +26,12 @@ variable "lambda_additional_policy" {
   default     = null
 }
 
+variable "lambda_assume_role_policy" {
+  description = "(Optional) Lambda role assume role policy. When null, the default Lambda service trust policy is used."
+  type        = string
+  default     = null
+}
+
 variable "deploy_group_users" {
   description = "(Optional) Name of Iam users to add a deploy group"
   type        = list(string)

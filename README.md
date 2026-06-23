@@ -60,12 +60,14 @@ No modules.
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
 | <a name="input_cloudformation_additional_policy"></a> [cloudformation\_additional\_policy](#input\_cloudformation\_additional\_policy) | (Optional) Cloudformation additional policy. | `string` | `null` | no |
+| <a name="input_cloudformation_assume_role_policy"></a> [cloudformation\_assume\_role\_policy](#input\_cloudformation\_assume\_role\_policy) | (Optional) Required if `create_deploy_iam_role` is true. The policy that grants an entity permission to assume the role. | `string` | `null` | no |
 | <a name="input_create_deploy_iam_role"></a> [create\_deploy\_iam\_role](#input\_create\_deploy\_iam\_role) | (Optional) Create deploy iam role. | `bool` | `false` | no |
 | <a name="input_create_deploy_iam_user"></a> [create\_deploy\_iam\_user](#input\_create\_deploy\_iam\_user) | (Optional) Create deploy iam role. | `bool` | `false` | no |
 | <a name="input_deploy_additional_policy"></a> [deploy\_additional\_policy](#input\_deploy\_additional\_policy) | (Optional) Deploy additional policy. | `string` | `null` | no |
 | <a name="input_deploy_assume_role_policy"></a> [deploy\_assume\_role\_policy](#input\_deploy\_assume\_role\_policy) | (Optional) Required if `create_deploy_iam_role` is true. The policy that grants an entity permission to assume the role. | `string` | `null` | no |
 | <a name="input_deploy_group_users"></a> [deploy\_group\_users](#input\_deploy\_group\_users) | (Optional) Name of Iam users to add a deploy group | `list(string)` | `[]` | no |
 | <a name="input_lambda_additional_policy"></a> [lambda\_additional\_policy](#input\_lambda\_additional\_policy) | (Optional) Lambda role additional policy. | `string` | `null` | no |
+| <a name="input_lambda_assume_role_policy"></a> [lambda\_assume\_role\_policy](#input\_lambda\_assume\_role\_policy) | (Optional) Lambda role assume role policy. When null, the default Lambda service trust policy is used. | `string` | `null` | no |
 | <a name="input_serverless_service_name"></a> [serverless\_service\_name](#input\_serverless\_service\_name) | (Required) Serverless name of service (function) | `string` | n/a | yes |
 | <a name="input_serverless_stage"></a> [serverless\_stage](#input\_serverless\_stage) | (Required) Serverless stage (environment) | `string` | n/a | yes |
 

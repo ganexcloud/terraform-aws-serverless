@@ -15,6 +15,30 @@ module "serverless_test2" {
   serverless_service_name   = "test2"
   serverless_stage          = "prod"
   create_deploy_iam_role    = true
+  lambda_assume_role_policy = <<EOF
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "",
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "lambda.amazonaws.com"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "aws:SourceAccount": "123456789"
+        },
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:lambda:us-east-1:123456789:function:test2-prod*"
+        }
+      }
+    }
+  ]
+}
+EOF
+
   deploy_assume_role_policy = <<EOF
 {
   "Version": "2012-10-17",
