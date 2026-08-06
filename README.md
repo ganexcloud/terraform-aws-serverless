@@ -1,3 +1,7 @@
+## Compatibility
+
+This module requires Terraform 0.13.1 or later. Older Terraform versions are not supported.
+
 <!-- BEGIN_TF_DOCS -->
 
 Get your serverless framework application to AWS, the right way.
@@ -13,7 +17,7 @@ Get your serverless framework application to AWS, the right way.
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 3.63 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | 6.51.0 |
 
 ## Modules
 
@@ -70,6 +74,7 @@ No modules.
 | <a name="input_lambda_assume_role_policy"></a> [lambda\_assume\_role\_policy](#input\_lambda\_assume\_role\_policy) | (Optional) Lambda role assume role policy. When null, the default Lambda service trust policy is used. | `string` | `null` | no |
 | <a name="input_serverless_service_name"></a> [serverless\_service\_name](#input\_serverless\_service\_name) | (Required) Serverless name of service (function) | `string` | n/a | yes |
 | <a name="input_serverless_stage"></a> [serverless\_stage](#input\_serverless\_stage) | (Required) Serverless stage (environment) | `string` | n/a | yes |
+| <a name="input_tags"></a> [tags](#input\_tags) | (Optional) A map of tags to assign to the resources. | `map(string)` | `{}` | no |
 
 ## Outputs
 
